@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Estilos de Navbar Sticky</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Contenedor del Selector de Navbars -->
+    <div class="navbar-selector-container">
+        <div class="container">
+            <label for="navbar-select">Elige un Estilo de Navbar Sticky:</label>
+            <select id="navbar-select" class="navbar-select">
+                <option value="navbar-1">1. Minimal Glass Sticky</option>
+                <option value="navbar-2">2. Gradient Slide Sticky</option>
+                <option value="navbar-3">3. Shadow Floating Sticky</option>
+                <option value="navbar-4">4. Border Glow Sticky</option>
+                <option value="navbar-5">5. Compact Modern Sticky</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Navegación Sticky (Clase por defecto: navbar-1) -->
+    <nav class="navbar navbar-1" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">StickyNav Pro</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#pricing" class="nav-link">Precios</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#contacto" class="nav-link btn-cta">Comenzar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>5 Estilos de Navbar 🎨</h1>
+            <p class="lead">
+                Haz scroll hacia abajo para ver el efecto `position: sticky` en acción y usa el selector para cambiar el diseño.
+            </p>
+            <a href="#features" class="btn-primary">Ver Features ↓</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <h2>🛠️ Características Únicas</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3>Position: Sticky</h3>
+                    <p>La propiedad mágica que mantiene tu menú visible al hacer scroll sin usar JavaScript.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Diseño Responsivo</h3>
+                    <p>Todos los navbars funcionan perfectamente en dispositivos móviles, adaptando el menú con el botón hamburguesa.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Transiciones CSS</h3>
+                    <p>Usamos CSS puro para crear animaciones suaves al pegar el navbar a la parte superior de la pantalla.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section section-alt">
+        <div class="container">
+            <h2>💰 Planes y Precios</h2>
+            <div class="pricing-grid">
+                <!-- Plan Básico -->
+                <div class="plan-card">
+                    <h3>Básico</h3>
+                    <p class="price">$19/mes</p>
+                    <ul>
+                        <li>✔️ Acceso Ilimitado</li>
+                        <li>✔️ Soporte Básico</li>
+                        <li>❌ Features Pro</li>
+                    </ul>
+                    <button class="btn-primary">Elegir Plan</button>
+                </div>
+                <!-- Plan Pro -->
+                <div class="plan-card featured-plan">
+                    <h3>Pro</h3>
+                    <p class="price">$49/mes</p>
+                    <ul>
+                        <li>✔️ Acceso Ilimitado</li>
+                        <li>✔️ Soporte Prioritario</li>
+                        <li>✔️ Features Pro</li>
+                    </ul>
+                    <button class="btn-primary">Elegir Plan</button>
+                </div>
+                <!-- Plan Empresa -->
+                <div class="plan-card">
+                    <h3>Empresa</h3>
+                    <p class="price">$99/mes</p>
+                    <ul>
+                        <li>✔️ Todo en Pro</li>
+                        <li>✔️ Cuentas Múltiples</li>
+                        <li>✔️ Consultoría Dedicada</li>
+                    </ul>
+                    <button class="btn-primary">Elegir Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="section">
+        <div class="container">
+            <h2>🗣️ Testimonios</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <p class="quote">"La usabilidad mejoró muchísimo con un navbar siempre visible. Los usuarios encuentran lo que buscan más rápido."</p>
+                    <p class="author">- María García, UX Designer</p>
+                </div>
+                <div class="testimonial">
+                    <p class="quote">"Implementar position: sticky fue mucho más fácil de lo que pensaba. El rendimiento es excelente."</p>
+                    <p class="author">- Carlos Pérez, Frontend Developer</p>
+                </div>
+                <div class="testimonial">
+                    <p class="quote">"El diseño oscuro es espectacular. Me encanta la opción de poder cambiar el estilo con un solo clic."</p>
+                    <p class="author">- Juan Lopez, Diseñador Gráfico</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section section-alt">
+        <div class="container">
+            <h2>📧 Contacto</h2>
+            <p>¿Tienes preguntas? ¡Contáctanos!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 StickyNav Demo. Ejercicio de Position: Sticky</p>
+        </div>
+    </footer>
+
+    <!-- Botón "Volver Arriba" (Position: Fixed) -->
+    <button class="btn-top" id="btnTop" title="Volver arriba">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
